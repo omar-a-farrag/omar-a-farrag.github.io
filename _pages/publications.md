@@ -130,12 +130,3 @@ author_profile: true
      </div>
    </details>
 
-4. **The Women Behind the Veil: Egyptian Women’s Advancement and Dismantling the Harem Culture in 20th Century Egypt** (undergrad capstone paper) December 2023 — \[[Manuscript]([https://www.dropbox.com/scl/fi/emt2lg6m7s4s60hq78wuq/applications_of_odes_to_econ_omar_farrag.pdf?rlkey=3ua105wvgczfdhvltms3xjxt0&st=x8n6d5se&dl=0](https://drive.google.com/file/d/1X0audcgBh7NPzcCY5MLbX5hpQz2TVsSV/view))\] 
-   <details style="margin-top: 5px; margin-bottom: 15px;">
-     <summary style="cursor: pointer;">Details</summary>
-     <div style="margin-top: 10px; margin-bottom: 10px;">This is a capstone research paper I wrote while an undergrad at UNC-Chapel Hill -- outside of economics, one my interests is modern Middle Eastern history. This work looks at the role of three women in modern Egypt's feminist movement: Nabawyia Musa, writer and scholar; Huda Sha'arwi, noblewoman and founder of the Egyptian Feminist Union and the journal <em>L'Égyptienne</em>; and Sha'arawi's protégé, Saiza Nabarawi. 
-       <p style="margin-top: 0;"> </p>
-       
-       <img src="../images/women_behind_veil.png" alt="India economy graph" style="max-width: 100%; border: 1px solid #eee; border-radius: 4px; margin-top: 15px; display: block; margin-left: auto; margin-right: auto;">
-     </div>
-   </details>
