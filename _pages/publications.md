@@ -25,7 +25,7 @@ author_profile: true
      <div style="margin-top: 10px; margin-bottom: 10px;">
        <p style="margin-top: 0;">I investigate how hospitals substitute across physicians (MD/DO) and mid-level providers. Exploiting the 2015 New York State Nurse Practitioner Modernization Act (NPMA), which granted experienced Nurse Practitioners (NPs) autonomy while leaving Physician Assistants (PAs) protected under an MD's license, I construct a novel longitudinal dataset from Medicare records (2013-2023) linking services to facilities, satisfaction and quality scores, and clinical outcomes. Despite the law, overall patients seen did not increase. Diff-in-Diff estimates suggest increased liability induced NPs to practice defensively, while PAs saw more low-complexity cases. To run counterfactual simulations, I build a structural model utilizing a multitask principal-agent mechanism that links provider behavior to a hospital production function, while incorporating a latent-class demand framework for patient demand. Model simulations imply that the NPMA reduced high-acuity patients’ probability of choosing the included New York hospitals by 1.97 percentage points and increased annual Part D opioid claims by 175,774 (17.83\%), while reducing Medicare Part B allowed amounts by only 0.03\%. Ultimately, expanding non-MD scope does not simply increase access to care: results suggest mid-levels respond to liability and institutional incentives similarly to physicians, likely altering clinical decisions affecting patient welfare.</p>
        
-       <img src="../images/np_project_table7.png" alt="NPMA outcomes graph" style="max-width: 100%; border: 1px solid #eee; border-radius: 4px; margin-top: 15px; display: block; margin-left: auto; margin-right: auto;">
+       <img src="../images/nys_np_table.png" alt="NPMA outcomes graph" style="max-width: 100%; border: 1px solid #eee; border-radius: 4px; margin-top: 15px; display: block; margin-left: auto; margin-right: auto;">
      </div>
    </details>
 
@@ -127,5 +127,15 @@ author_profile: true
        <p style="margin-top: 0;">When considering applications of ordinary and partial differential equations, discussions almost always revolve around the “traditional” sciences: biology, chemistry, physics, and their intersections. However, ODEs and PDEs are used to describe all sorts of phenomena in the real world outside of these fields. The purpose of this paper is to highlight the connection between our study of differential equations and economics, using the Nobel-Prize-winning Solow-Swan Model – which models the long-term growth of an economy – as an example. </p>
        
        <img src="../images/ode_to_econ.png" alt="India economy graph" style="max-width: 100%; border: 1px solid #eee; border-radius: 4px; margin-top: 15px; display: block; margin-left: auto; margin-right: auto;">
+     </div>
+   </details>
+
+4. **The Women Behind the Veil: Egyptian Women’s Advancement and Dismantling the Harem Culture in 20th Century Egypt** (undergrad capstone paper) December 2023 — \[[Manuscript]([https://www.dropbox.com/scl/fi/emt2lg6m7s4s60hq78wuq/applications_of_odes_to_econ_omar_farrag.pdf?rlkey=3ua105wvgczfdhvltms3xjxt0&st=x8n6d5se&dl=0](https://drive.google.com/file/d/1X0audcgBh7NPzcCY5MLbX5hpQz2TVsSV/view))\] 
+   <details style="margin-top: 5px; margin-bottom: 15px;">
+     <summary style="cursor: pointer;">Details</summary>
+     <div style="margin-top: 10px; margin-bottom: 10px;">This is a capstone research paper I wrote while an undergrad at UNC-Chapel Hill -- outside of economics, one my interests is modern Middle Eastern history. This work looks at the role of three women in modern Egypt's feminist movement: Nabawyia Musa, writer and scholar; Huda Sha'arwi, noblewoman and founder of the Egyptian Feminist Union and the journal <em>L'Égyptienne</em>; and Sha'arawi's protégé, Saiza Nabarawi. 
+       <p style="margin-top: 0;"> </p>
+       
+       <img src="../images/women_behind_veil.png" alt="India economy graph" style="max-width: 100%; border: 1px solid #eee; border-radius: 4px; margin-top: 15px; display: block; margin-left: auto; margin-right: auto;">
      </div>
    </details>
